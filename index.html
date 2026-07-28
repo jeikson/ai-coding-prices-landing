@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Comparativa clara de alternativas a Claude Code con precios en pesos colombianos, casos de uso y recomendaciones por presupuesto."
+    />
+    <meta property="og:title" content="Alternativas IA para programar: precios en Colombia" />
+    <meta
+      property="og:description"
+      content="Landing informativa con costos actualizados en COP para Claude Code, Gemini CLI, Aider, OpenCode, Codex, Copilot, Cursor y Windsurf."
+    />
+    <meta property="og:image" content="assets/ai-coding-tools-hero.png" />
+    <title>Alternativas IA para programar | Precios Colombia</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Navegacion principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>Toolkit IA</span>
+      </a>
+      <nav>
+        <a href="#comparativa">Comparativa</a>
+        <a href="#recomendacion">Recomendacion</a>
+        <a href="#tokens">Tokens</a>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <img
+          class="hero-image"
+          src="assets/ai-coding-tools-hero.png"
+          alt="Estacion de trabajo moderna con paneles de comparacion de asistentes de programacion con IA"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">TRM usada: 1 USD = 3.210,56 COP</p>
+          <h1>Alternativas a Claude Code con precios claros en Colombia</h1>
+          <p class="hero-copy">
+            Compara herramientas de IA para programar por costo mensual, modalidad de pago y mejor caso de uso antes de comprometer presupuesto.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#comparativa">Ver precios</a>
+            <a class="button secondary" href="#recomendacion">Elegir rapido</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="summary-band" aria-label="Resumen de precios">
+        <article>
+          <span>Mas barato mensual</span>
+          <strong>OpenCode Go / Copilot</strong>
+          <small>Desde 32 mil COP</small>
+        </article>
+        <article>
+          <span>Mas flexible</span>
+          <strong>Aider + Gemini</strong>
+          <small>Pagas segun API</small>
+        </article>
+        <article>
+          <span>Mas potente premium</span>
+          <strong>Claude Code Max</strong>
+          <small>321 mil - 642 mil COP</small>
+        </article>
+      </section>
+
+      <section class="section" id="comparativa">
+        <div class="section-heading">
+          <p class="eyebrow">Comparativa rapida</p>
+          <h2>Elige por presupuesto, no por hype</h2>
+          <p>
+            Las herramientas open source suelen ser gratis, pero el costo real aparece en el modelo que conectas. Por eso se separa plan mensual de pago por tokens.
+          </p>
+        </div>
+
+        <div class="filters" aria-label="Filtros de presupuesto">
+          <button class="filter is-active" type="button" data-filter="all">Todas</button>
+          <button class="filter" type="button" data-filter="free">Gratis / API</button>
+          <button class="filter" type="button" data-filter="low">Hasta 35 mil</button>
+          <button class="filter" type="button" data-filter="mid">Hasta 130 mil</button>
+          <button class="filter" type="button" data-filter="high">Premium</button>
+        </div>
+
+        <div class="tool-grid" id="toolGrid">
+          <article class="tool-card" data-tier="high">
+            <div class="card-top">
+              <span class="tool-icon claude">C</span>
+              <span class="badge premium">Premium</span>
+            </div>
+            <h3>Claude Code / Claude</h3>
+            <p class="price">$20, $100 o $200 USD</p>
+            <p class="cop">64 mil, 321 mil o 642 mil COP/mes</p>
+            <p>Excelente para tareas dificiles, refactors grandes y depuracion compleja. Su punto debil es el costo cuando se usa intensivamente.</p>
+          </article>
+
+          <article class="tool-card" data-tier="free">
+            <div class="card-top">
+              <span class="tool-icon gemini">G</span>
+              <span class="badge free">Gratis/API</span>
+            </div>
+            <h3>Gemini CLI</h3>
+            <p class="price">Gratis con cuota, API variable</p>
+            <p class="cop">Desde cientos de COP por millon de tokens</p>
+            <p>La ruta mas economica para empezar desde terminal, especialmente con modelos Flash y tareas frecuentes de baja complejidad.</p>
+          </article>
+
+          <article class="tool-card" data-tier="free">
+            <div class="card-top">
+              <span class="tool-icon aider">A</span>
+              <span class="badge free">Open source</span>
+            </div>
+            <h3>Aider</h3>
+            <p class="price">$0 por herramienta</p>
+            <p class="cop">Pagas el modelo conectado</p>
+            <p>Muy fuerte en repos Git. Ideal si quieres control fino de gasto usando Gemini, OpenAI, Claude o modelos locales.</p>
+          </article>
+
+          <article class="tool-card" data-tier="low">
+            <div class="card-top">
+              <span class="tool-icon opencode">O</span>
+              <span class="badge value">Valor</span>
+            </div>
+            <h3>OpenCode</h3>
+            <p class="price">$0 BYOK o $10 USD/mes Go</p>
+            <p class="cop">0 a 32 mil COP/mes</p>
+            <p>Agente open source en terminal, multi-modelo. Muy buena alternativa si buscas autonomia sin saltar a planes de 100 USD.</p>
+          </article>
+
+          <article class="tool-card" data-tier="mid">
+            <div class="card-top">
+              <span class="tool-icon codex">X</span>
+              <span class="badge balanced">Balance</span>
+            </div>
+            <h3>Codex / ChatGPT</h3>
+            <p class="price">Incluido en planes ChatGPT</p>
+            <p class="cop">Free o Plus cerca de 64 mil COP/mes</p>
+            <p>Conveniente si ya pagas ChatGPT. Buena opcion para edicion de codigo, explicaciones y trabajo asistido en repos.</p>
+          </article>
+
+          <article class="tool-card" data-tier="free">
+            <div class="card-top">
+              <span class="tool-icon cline">R</span>
+              <span class="badge free">BYOK</span>
+            </div>
+            <h3>Cline / Roo Code</h3>
+            <p class="price">$0 por extension</p>
+            <p class="cop">API variable; local puede ser 0 COP adicional</p>
+            <p>Potente dentro de VS Code. El gasto depende totalmente del modelo: barato con local/Gemini, alto con Claude Sonnet.</p>
+          </article>
+
+          <article class="tool-card" data-tier="free">
+            <div class="card-top">
+              <span class="tool-icon continue">N</span>
+              <span class="badge free">Open source</span>
+            </div>
+            <h3>Continue.dev</h3>
+            <p class="price">$0 por core</p>
+            <p class="cop">Pagas API o usas local</p>
+            <p>Buena base para un copiloto configurable. Menos plug-and-play, pero muy eficiente si ya tienes modelos locales o APIs baratas.</p>
+          </article>
+
+          <article class="tool-card" data-tier="mid">
+            <div class="card-top">
+              <span class="tool-icon cursor">U</span>
+              <span class="badge balanced">IDE</span>
+            </div>
+            <h3>Cursor</h3>
+            <p class="price">Pro cerca de $20 USD/mes</p>
+            <p class="cop">64 mil COP/mes</p>
+            <p>Experiencia muy pulida en editor. Conviene si valoras velocidad de flujo y menos configuracion tecnica.</p>
+          </article>
+
+          <article class="tool-card" data-tier="mid">
+            <div class="card-top">
+              <span class="tool-icon windsurf">W</span>
+              <span class="badge balanced">IDE</span>
+            </div>
+            <h3>Windsurf</h3>
+            <p class="price">Pro cerca de $20 USD/mes</p>
+            <p class="cop">64 mil COP/mes</p>
+            <p>Similar a Cursor en precio para usuarios nuevos. Atractivo si quieres IDE con agente y cuotas predecibles.</p>
+          </article>
+
+          <article class="tool-card" data-tier="low">
+            <div class="card-top">
+              <span class="tool-icon copilot">P</span>
+              <span class="badge value">Barato</span>
+            </div>
+            <h3>GitHub Copilot</h3>
+            <p class="price">$10 o $39 USD/mes</p>
+            <p class="cop">32 mil o 125 mil COP/mes</p>
+            <p>Gran costo-beneficio para VS Code/GitHub. No siempre reemplaza a Claude Code, pero cubre mucho trabajo diario.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section decision" id="recomendacion">
+        <div class="section-heading">
+          <p class="eyebrow">Recomendacion Jarvis</p>
+          <h2>La combinacion inteligente</h2>
+        </div>
+        <div class="decision-grid">
+          <article>
+            <span class="step">1</span>
+            <h3>Trabajo diario barato</h3>
+            <p>Usa Gemini CLI, Aider, OpenCode o Copilot para explicaciones, cambios pequenos, boilerplate y bugs comunes.</p>
+          </article>
+          <article>
+            <span class="step">2</span>
+            <h3>Editor comodo</h3>
+            <p>Si quieres menos configuracion, Cursor, Windsurf o Codex Plus entran en el rango de 64 mil COP mensuales.</p>
+          </article>
+          <article>
+            <span class="step">3</span>
+            <h3>Problemas bravos</h3>
+            <p>Reserva Claude Code Max para arquitectura, refactors delicados y bugs que cuestan horas humanas.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section token-section" id="tokens">
+        <div class="token-copy">
+          <p class="eyebrow">Costo invisible</p>
+          <h2>Los tokens son donde se gana o se pierde el presupuesto</h2>
+          <p>
+            Una herramienta gratis puede volverse costosa si la conectas a un modelo caro y le das repos enormes sin control. La estrategia es usar modelos economicos para el 80% y modelos premium solo cuando el retorno sea claro.
+          </p>
+        </div>
+        <div class="token-list" aria-label="Costos por millon de tokens">
+          <div>
+            <span>Gemini Flash</span>
+            <strong>321 a 8.026 COP</strong>
+          </div>
+          <div>
+            <span>Gemini Pro</span>
+            <strong>4.013 a 38.527 COP</strong>
+          </div>
+          <div>
+            <span>Claude Sonnet</span>
+            <strong>9.632 / 48.158 COP</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Precios aproximados con TRM de 3.210,56 COP. Revisa siempre el checkout oficial antes de pagar.</p>
+      <a href="#inicio">Volver arriba</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
